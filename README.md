@@ -13,8 +13,10 @@
 - `schema_and_seed.sql` — DDL/DML-скрипт для развёртывания таблиц и наполнения тестовыми данными (включая заложенные дефекты).
 - `queries.sql` — комментированный набор SQL-запросов для проверки БД.
 
+## Результаты выполнения запросов (PostgreSQL)
+![Результаты выполнения SQL-запросов в SQLize.online](./sql-results.png)
+
 ## Как проверить работу запросов
-1. Откройте любую онлайн-песочницу PostgreSQL (например, [DB Fiddle](https://db-fiddle.com)).
-2. В левую панель (**Schema SQL**) вставьте содержимое файла `schema_and_seed.sql`.
-3. В правую панель (**Query SQL**) вставьте запросы из `queries.sql` и нажмите **Run**.
+1. Откройте онлайн-песочницу PostgreSQL [SQLize.online](https://sqlize.online).
+2. Выберите сервер **PostgreSQL 18**, вставьте содержимое `schema_and_seed.sql`, затем ниже добавьте `queries.sql` и нажмите **Run**.
 
