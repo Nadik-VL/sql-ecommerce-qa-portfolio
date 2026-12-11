@@ -17,6 +17,6 @@
 ![Результаты выполнения SQL-запросов в SQLize.online](./sql-results.png)
 
 ## Как проверить работу запросов
-1. Откройте онлайн-песочницу PostgreSQL [SQLize.online](https://sqlize.online).
-2. Выберите сервер **PostgreSQL 18**, вставьте содержимое `schema_and_seed.sql`, затем ниже добавьте `queries.sql` и нажмите **Run**.
+- **В один клик:** откройте [готовый прогон с таблицами и запросами в SQLize.online](https://sqlize.online/s/tX) и нажмите **Run**.
+- **Вручную:** откройте [SQLize.online](https://sqlize.online), выберите сервер **PostgreSQL 18**, вставьте содержимое `schema_and_seed.sql`, затем ниже добавьте `queries.sql` и нажмите **Run**.
 
